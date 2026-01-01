@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-commerce Website Design</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">MyShop</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Products</a></li>
+    <li><a href="#">Cart</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- SLIDER / HERO -->
+<section class="hero">
+  <h1>Welcome to MyShop</h1>
+  <p>Your one-stop online store</p>
+</section>
+
+<!-- SHOP BY CATEGORY -->
+<section class="section">
+  <h2>Shop by Category</h2>
+  <div class="grid">
+    <div class="card">Electronics</div>
+    <div class="card">Fashion</div>
+    <div class="card">Books</div>
+    <div class="card">Home Appliances</div>
+  </div>
+</section>
+
+<!-- LATEST PRODUCTS -->
+<section class="section">
+  <h2>Latest Products</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Product 1</h3>
+      <p>₹999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="card">
+      <h3>Product 2</h3>
+      <p>₹1499</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="card">
+      <h3>Product 3</h3>
+      <p>₹799</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <h2>Featured Products</h2>
+
+  <!-- PRODUCT GRID -->
+<p id="loading">Loading products...</p>
+<p id="error" style="display:none; color:red;">Failed to load products.</p>
+
+<div class="product-grid" id="productGrid"></div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features">
+  <h2>Why Choose Us?</h2>
+  <ul>
+    <li>✔ Secure Payment</li>
+    <li>✔ Fast Delivery</li>
+    <li>✔ Easy Returns</li>
+  </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 E-commerce Website Design | Internship Project</p>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script src="scripts/app.js"></script>
+</body>
+</html>
